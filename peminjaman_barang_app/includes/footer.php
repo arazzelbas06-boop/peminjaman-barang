@@ -1,0 +1,1 @@
+</section><footer class="footer">© <?= date('Y') ?> InventarisKu · Sistem Informasi Peminjaman Barang</footer></main></div><script>lucide.createIcons();</script><script src="../assets/app.js"></script></body></html>
